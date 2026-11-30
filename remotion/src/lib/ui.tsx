@@ -13,7 +13,7 @@ export const Title: React.FC<TxtP> = ({text, x = 960, y = 540, size = 120, color
   const f = useCurrentFrame();
   const tr = useTr();
   const t = tr(text);
-  const fs = fit(t, size, maxW, font === HAND ? 0.42 : 0.62);
+  const fs = fit(t, size, maxW, font === HAND ? 0.46 : 0.7);
   const k = noPop ? fadeIn(f, at) : pop(f, at);
   if (f < at) return null;
   return (

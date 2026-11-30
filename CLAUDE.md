@@ -10,5 +10,6 @@
 - [x] Шаг 3 сценарий: videos/01-banya (script.md, voice.txt)
 - [x] Шаг 4 озвучка: audio/voice_raw.mp3 (12:18), sentences.ts (281 предл., tools/align.py), voice.wav = loudnorm −16 (не в git, пересоздать: ffmpeg -i voice_raw.mp3 -af loudnorm=I=-16:TP=-1.5:LRA=11 -ar 48000 voice.wav)
 - [x] Звук: БЕЗ музыки. SFX на панчлайнах (−20…−24 дБ) + атмосфера по сценам (~−32 дБ). Только Pixabay без Content ID.
-- [x] Стиль: рисованные ИИ-картинки (как у образца) + Remotion сверху. Промпты: videos/01-banya/prompts.md (87 картинок + 5 референсов). Картинки класть в remotion/public/01-banya/img/NNN.png
-- [~] Шаг 5 анимация: движок и SVG-библиотека готовы (src/lib), ch1.tsx — мультяшная версия 0–58 (запасной вариант)
+- [x] СТИЛЬ (решение пользователя 30.11): видео 01 делаем в МУЛЬТЯШНОЙ SVG-версии (марионетки), без ИИ-картинок. Вариант с картинками отложен; материалы остаются: Промпты: videos/01-banya/prompts.md (87 картинок + 5 референсов). Картинки класть в remotion/public/01-banya/img/NNN.png
+- [x] Шаг 5 анимация: SVG-версия, все 281 предложение (src/ch/ch1–ch5.tsx, 280 кадров). Звук: синтез ffmpeg (public/sfx, без Content ID) — Pixabay недоступен из контейнера (Cloudflare + cdn закрыт)
+- [ ] Шаг 6 рендер

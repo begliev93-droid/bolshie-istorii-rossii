@@ -10,6 +10,7 @@ import {Outro} from './ch/outro';
 import {SfxTrack} from './ch/sfx';
 import {Demo, DEMO_DUR} from './ch/demo';
 
+const ALL = [...ch1, ...SHOTS_REST];
 const TOTAL = Math.ceil((PAD + AUDIO_DURATION + TAIL) * FPS);
 
 const FontGate: React.FC<{children: React.ReactNode}> = ({children}) => {
@@ -29,10 +30,10 @@ export const Banya01: React.FC<{lang: Lang; muted?: boolean}> = ({lang, muted}) 
     <LangCtx.Provider value={lang}>
       <FontGate>
         <AbsoluteFill style={{background: '#F3E9D2'}}>
-          <ShotTrack shots={[...ch1, ...SHOTS_REST]} S={sentences} total={outroFrom} />
+          <ShotTrack shots={ALL} S={sentences} total={outroFrom} />
           <Sequence from={outroFrom}><Outro /></Sequence>
           {!muted && <Sequence from={Math.round(PAD * FPS)}><Audio src={staticFile('01-banya/voice.wav')} /></Sequence>}
-          {!muted && <SfxTrack />}
+          {!muted && <SfxTrack shots={ALL} total={outroFrom} />}
         </AbsoluteFill>
       </FontGate>
     </LangCtx.Provider>

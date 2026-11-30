@@ -14,7 +14,7 @@ export type Look = {
   beard?: 'none' | 'short' | 'long' | 'huge' | 'mustache' | 'sideburns'; beardColor?: string;
   hat?: 'none' | 'ushanka' | 'felt' | 'bowler' | 'crown' | 'tricorn' | 'scythian' | 'halo' | 'kokoshnik' | 'wig' | 'cap' | 'veil' | 'helmet' | 'feather';
   hatColor?: string; h?: number; head?: number; wide?: number;
-  naked?: boolean; dress?: boolean; belt?: string; robe?: boolean; collar?: string;
+  naked?: boolean; dress?: boolean; kid?: boolean; belt?: string; robe?: boolean; collar?: string;
 };
 export type PuppetProps = {
   name: string; look: Look; x?: number; y?: number; s?: number; flip?: boolean;
@@ -62,8 +62,10 @@ export const Puppet: React.FC<PuppetProps> = (p) => {
   const bob = walking ? -Math.abs(Math.cos(wph)) * 6 : 0; // плавный косинус
   const shiv = p.shiver ? Math.sin(t * 60) * p.shiver : 0;
 
-  const legLen = 100 * hs, torso = 115 * hs, R = 50 * hd;
-  const hipY = -legLen, shY = hipY - torso, neckY = shY - 10, headY = neckY - R * 0.85;
+  // урок: дети — свои пропорции (большая голова, без шеи, короткие ножки)
+  const kid = !!L.kid;
+  const legLen = 100 * hs * (kid ? 0.7 : 1), torso = 115 * hs * (kid ? 0.85 : 1), R = 50 * hd;
+  const hipY = -legLen, shY = hipY - torso, neckY = kid ? shY + 6 : shY - 10, headY = neckY - R * (kid ? 0.75 : 0.85);
   const hipW = 17 * wd, shW = 30 * wd;
   const pose = POSES[p.pose ?? 'stand'];
   let [a1, a2, b1, b2] = pose;
@@ -114,7 +116,7 @@ export const Puppet: React.FC<PuppetProps> = (p) => {
   };
   const body = (m: Mode) => (
     <>
-      <Cap x1={0} y1={shY} x2={0} y2={neckY - 6} w={20} c={skin} mode={m} />
+      {!kid && <Cap x1={0} y1={shY} x2={0} y2={neckY - 6} w={20} c={skin} mode={m} />}
       <path d={torsoPath()} {...P(m, L.naked ? skin : (L.shirt ?? C.red))} />
       {L.naked && <path d={`M ${-hipW - 16} ${hipY - 16} L ${hipW + 16} ${hipY - 16} L ${hipW + 22} ${hipY + 38} L ${-hipW - 22} ${hipY + 38} Z`} {...P(m, '#FFFFFF')} />}
     </>
@@ -175,7 +177,7 @@ export const Puppet: React.FC<PuppetProps> = (p) => {
         </g>
         <Two draw={(m) => armDraw(AR, m)} />
         {p.prop && p.prop !== 'none' && (
-          <g transform={`translate(${AR.hx} ${AR.hy}) rotate(${-(a2) + 180})`}>
+          <g transform={`translate(${AR.hx} ${AR.hy}) rotate(${p.prop === 'pen' ? 15 : -(a2) + 180})`}>
             <PropShape kind={p.prop} />
           </g>
         )}

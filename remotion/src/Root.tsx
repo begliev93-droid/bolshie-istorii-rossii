@@ -1,0 +1,45 @@
+import React, {useEffect, useState} from 'react';
+import {Composition, AbsoluteFill, Audio, Sequence, staticFile, delayRender, continueRender} from 'remotion';
+import './lib/fonts';
+import {LangCtx, Lang} from './lib/i18n';
+import {ShotTrack, FPS, PAD, TAIL} from './lib/shot';
+import {sentences, AUDIO_DURATION} from './sentences-01';
+import {ch1} from './ch/ch1';
+import {SHOTS_REST} from './ch/rest';
+import {Outro} from './ch/outro';
+import {SfxTrack} from './ch/sfx';
+
+const TOTAL = Math.ceil((PAD + AUDIO_DURATION + TAIL) * FPS);
+
+const FontGate: React.FC<{children: React.ReactNode}> = ({children}) => {
+  const [h] = useState(() => delayRender('fonts'));
+  useEffect(() => {
+    Promise.all([
+      document.fonts.load('900 60px Rubik', 'АБВ abc'), document.fonts.load('800 60px Rubik', 'АБВ abc'),
+      document.fonts.load('700 60px Caveat', 'АБВ abc'),
+    ]).then(() => continueRender(h)).catch(() => continueRender(h));
+  }, [h]);
+  return <>{children}</>;
+};
+
+export const Banya01: React.FC<{lang: Lang; muted?: boolean}> = ({lang, muted}) => {
+  const outroFrom = Math.round((PAD + AUDIO_DURATION + 0.3) * FPS);
+  return (
+    <LangCtx.Provider value={lang}>
+      <FontGate>
+        <AbsoluteFill style={{background: '#F3E9D2'}}>
+          <ShotTrack shots={[...ch1, ...SHOTS_REST]} S={sentences} total={outroFrom} />
+          <Sequence from={outroFrom}><Outro /></Sequence>
+          {!muted && <Sequence from={Math.round(PAD * FPS)}><Audio src={staticFile('01-banya/voice.wav')} /></Sequence>}
+          {!muted && <SfxTrack />}
+        </AbsoluteFill>
+      </FontGate>
+    </LangCtx.Provider>
+  );
+};
+
+export const RemotionRoot: React.FC = () => (
+  <>
+    <Composition id="Banya01" component={Banya01} durationInFrames={TOTAL} fps={FPS} width={1920} height={1080} defaultProps={{lang: 'ru' as Lang, muted: false}} />
+  </>
+);

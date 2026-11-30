@@ -1,0 +1,439 @@
+КАК ПОЛЬЗОВАТЬСЯ
+1) В Nano Banana нажмите «+» / скрепку и прикрепите картинки из строки «ПРИКРЕПИТЬ» (они лежат в папке refs). Если там «—», ничего не прикрепляйте.
+2) Скопируйте ВЕСЬ текст из строки «ПРОМПТ» в поле ввода и отправьте.
+3) Сохраните результат под именем из строки «ФАЙЛ».
+
+===== 001  (предложения 0–2) =====
+ПРИКРЕПИТЬ: —
+ФАЙЛ: 001.png
+ПРОМПТ: Night in a small Russian village near Vologda, −30 °C frost. A small wooden log bathhouse (banya) with a warmly glowing window and smoke from its chimney, deep snowdrifts, starry sky, full moon, dark wooden izbas in the background. Warm painterly digital illustration, semi-realistic storybook style, expressive faces, soft cinematic lighting, rich saturated colors, detailed textures, clean soft outlines, 16:9 widescreen composition, no text, no letters, no captions, no watermark.
+
+===== 002  (предложения 3) =====
+ПРИКРЕПИТЬ: R3_english.jpg
+ФАЙЛ: 002.png
+ПРОМПТ: Use the attached reference images and keep the characters exactly as they look there (image 1 is the Englishman with a ginger mustache). The door of a snowy log banya bursts open at night and the Englishman flies out in a cloud of steam, arms flailing, motion blur, snow flying. Warm painterly digital illustration, semi-realistic storybook style, expressive faces, soft cinematic lighting, rich saturated colors, detailed textures, clean soft outlines, 16:9 widescreen composition, no text, no letters, no captions, no watermark.
+
+===== 003  (предложения 4) =====
+ПРИКРЕПИТЬ: R3_english.jpg
+ФАЙЛ: 003.png
+ПРОМПТ: Use the attached reference images and keep the characters exactly as they look there (image 1 is the Englishman with a ginger mustache). Close-up of the Englishman at night, his skin bright red like a boiled crayfish, steam rising from his body, wide shocked eyes, snow falling. Warm painterly digital illustration, semi-realistic storybook style, expressive faces, soft cinematic lighting, rich saturated colors, detailed textures, clean soft outlines, 16:9 widescreen composition, no text, no letters, no captions, no watermark.
+
+===== 004  (предложения 5–6) =====
+ПРИКРЕПИТЬ: R3_english.jpg
+ФАЙЛ: 004.png
+ПРОМПТ: Use the attached reference images and keep the characters exactly as they look there (image 1 is the Englishman with a ginger mustache). The Englishman has fallen chest-deep into a snowdrift at night and is screaming, snow splashing around him, the glowing banya behind. Warm painterly digital illustration, semi-realistic storybook style, expressive faces, soft cinematic lighting, rich saturated colors, detailed textures, clean soft outlines, 16:9 widescreen composition, no text, no letters, no captions, no watermark.
+
+===== 005  (предложения 7–11) =====
+ПРИКРЕПИТЬ: R3_english.jpg
+ФАЙЛ: 005.png
+ПРОМПТ: Use the attached reference images and keep the characters exactly as they look there (image 1 is the Englishman with a ginger mustache). The Englishman sits in a snowdrift at night, shivering, holding a smartphone to his ear with a desperate face; birch leaves are stuck to his back. Warm painterly digital illustration, semi-realistic storybook style, expressive faces, soft cinematic lighting, rich saturated colors, detailed textures, clean soft outlines, 16:9 widescreen composition, no text, no letters, no captions, no watermark.
+
+===== 006  (предложения 12–14) =====
+ПРИКРЕПИТЬ: R1_kuzmich.jpg, R3_english.jpg
+ФАЙЛ: 006.png
+ПРОМПТ: Use the attached reference images and keep the characters exactly as they look there (image 1 is Kuzmich (the little old house spirit with a white beard and red shirt), image 2 is the Englishman with a ginger mustache). Kuzmich stands calmly next to the shivering Englishman in the snow, raising a reassuring hand; the cosy glowing banya behind them. Warm painterly digital illustration, semi-realistic storybook style, expressive faces, soft cinematic lighting, rich saturated colors, detailed textures, clean soft outlines, 16:9 widescreen composition, no text, no letters, no captions, no watermark.
+
+===== 007  (предложения 15) =====
+ПРИКРЕПИТЬ: R4_russian.jpg
+ФАЙЛ: 007.png
+ПРОМПТ: Use the attached reference images and keep the characters exactly as they look there (image 1 is the bearded Russian bather). Split composition: the left half is a fiery hot steam room, the right half is a snowy winter night; the Russian bather leaps joyfully from the heat into the snow. Warm painterly digital illustration, semi-realistic storybook style, expressive faces, soft cinematic lighting, rich saturated colors, detailed textures, clean soft outlines, 16:9 widescreen composition, no text, no letters, no captions, no watermark.
+
+===== 008  (предложения 16) =====
+ПРИКРЕПИТЬ: —
+ФАЙЛ: 008.png
+ПРОМПТ: A group of shocked foreign tourists in winter coats staring in horror at something off-screen, hands over mouths, snowy village street. Warm painterly digital illustration, semi-realistic storybook style, expressive faces, soft cinematic lighting, rich saturated colors, detailed textures, clean soft outlines, 16:9 widescreen composition, no text, no letters, no captions, no watermark.
+
+===== 009  (предложения 17–20) =====
+ПРИКРЕПИТЬ: R1_kuzmich.jpg
+ФАЙЛ: 009.png
+ПРОМПТ: Use the attached reference images and keep the characters exactly as they look there (image 1 is Kuzmich (the little old house spirit with a white beard and red shirt)). Kuzmich inside a cosy old Russian izba next to a big white Russian stove, waving at the viewer, warm firelight. Warm painterly digital illustration, semi-realistic storybook style, expressive faces, soft cinematic lighting, rich saturated colors, detailed textures, clean soft outlines, 16:9 widescreen composition, no text, no letters, no captions, no watermark.
+
+===== 010  (предложения 21–23) =====
+ПРИКРЕПИТЬ: R1_kuzmich.jpg
+ФАЙЛ: 010.png
+ПРОМПТ: Use the attached reference images and keep the characters exactly as they look there (image 1 is Kuzmich (the little old house spirit with a white beard and red shirt)). Kuzmich sits smugly on the ledge of a Russian stove; behind him swirling memory clouds show a village wedding, a house fire and the tall silhouette of Peter the Great. Warm painterly digital illustration, semi-realistic storybook style, expressive faces, soft cinematic lighting, rich saturated colors, detailed textures, clean soft outlines, 16:9 widescreen composition, no text, no letters, no captions, no watermark.
+
+===== 011  (предложения 24–25) =====
+ПРИКРЕПИТЬ: R1_kuzmich.jpg
+ФАЙЛ: 011.png
+ПРОМПТ: Use the attached reference images and keep the characters exactly as they look there (image 1 is Kuzmich (the little old house spirit with a white beard and red shirt)). On a snowy day Kuzmich stands outside a log banya, the door just slammed in his face, peeking offended through a small window. Warm painterly digital illustration, semi-realistic storybook style, expressive faces, soft cinematic lighting, rich saturated colors, detailed textures, clean soft outlines, 16:9 widescreen composition, no text, no letters, no captions, no watermark.
+
+===== 012  (предложения 26–28) =====
+ПРИКРЕПИТЬ: R2_bannik.jpg
+ФАЙЛ: 012.png
+ПРОМПТ: Use the attached reference images and keep the characters exactly as they look there (image 1 is Bannik (the green bathhouse spirit)). Bannik sits on the top bench of a dim steamy log banya, eyes glowing, holding a birch broom, steam swirling. Warm painterly digital illustration, semi-realistic storybook style, expressive faces, soft cinematic lighting, rich saturated colors, detailed textures, clean soft outlines, 16:9 widescreen composition, no text, no letters, no captions, no watermark.
+
+===== 013  (предложения 29–30) =====
+ПРИКРЕПИТЬ: R1_kuzmich.jpg, R2_bannik.jpg
+ФАЙЛ: 013.png
+ПРОМПТ: Use the attached reference images and keep the characters exactly as they look there (image 1 is Kuzmich (the little old house spirit with a white beard and red shirt), image 2 is Bannik (the green bathhouse spirit)). Kuzmich and Bannik stand back to back with arms crossed, offended; the left half is a cosy izba, the right half a steamy banya. Warm painterly digital illustration, semi-realistic storybook style, expressive faces, soft cinematic lighting, rich saturated colors, detailed textures, clean soft outlines, 16:9 widescreen composition, no text, no letters, no captions, no watermark.
+
+===== 014  (предложения 31–33) =====
+ПРИКРЕПИТЬ: —
+ФАЙЛ: 014.png
+ПРОМПТ: A traditional Russian log banya (srub) in winter daylight among birch trees, snow on the roof, smoke from the chimney. Warm painterly digital illustration, semi-realistic storybook style, expressive faces, soft cinematic lighting, rich saturated colors, detailed textures, clean soft outlines, 16:9 widescreen composition, no text, no letters, no captions, no watermark.
+
+===== 015  (предложения 34–37) =====
+ПРИКРЕПИТЬ: —
+ФАЙЛ: 015.png
+ПРОМПТ: Interior of a Russian banya: a stone stove (kamenka) full of hot stones, a wooden ladle pouring water, a huge burst of white steam, wooden benches, warm light. Warm painterly digital illustration, semi-realistic storybook style, expressive faces, soft cinematic lighting, rich saturated colors, detailed textures, clean soft outlines, 16:9 widescreen composition, no text, no letters, no captions, no watermark.
+
+===== 016  (предложения 38–39) =====
+ПРИКРЕПИТЬ: R5_finn.jpg
+ФАЙЛ: 016.png
+ПРОМПТ: Use the attached reference images and keep the characters exactly as they look there (image 1 is the blond Finn in a blue sauna hat). A Finnish sauna: the Finnish man sits on a dry wooden bench in hot dry air, a thermometer on the wall, dry golden light like in a desert. Warm painterly digital illustration, semi-realistic storybook style, expressive faces, soft cinematic lighting, rich saturated colors, detailed textures, clean soft outlines, 16:9 widescreen composition, no text, no letters, no captions, no watermark.
+
+===== 017  (предложения 40–42) =====
+ПРИКРЕПИТЬ: R5_finn.jpg
+ФАЙЛ: 017.png
+ПРОМПТ: Use the attached reference images and keep the characters exactly as they look there (image 1 is the blond Finn in a blue sauna hat). The Finnish man in a Russian banya full of thick steam, sweating heavily and melting; a dream bubble above him shows a desert with palm trees. Warm painterly digital illustration, semi-realistic storybook style, expressive faces, soft cinematic lighting, rich saturated colors, detailed textures, clean soft outlines, 16:9 widescreen composition, no text, no letters, no captions, no watermark.
+
+===== 018  (предложения 43–44) =====
+ПРИКРЕПИТЬ: R4_russian.jpg, R5_finn.jpg
+ФАЙЛ: 018.png
+ПРОМПТ: Use the attached reference images and keep the characters exactly as they look there (image 1 is the bearded Russian bather, image 2 is the blond Finn in a blue sauna hat). The Finn and the Russian sit face to face on the top bench of a banya, arguing; the Finn boasts with a raised finger. Warm painterly digital illustration, semi-realistic storybook style, expressive faces, soft cinematic lighting, rich saturated colors, detailed textures, clean soft outlines, 16:9 widescreen composition, no text, no letters, no captions, no watermark.
+
+===== 019  (предложения 45) =====
+ПРИКРЕПИТЬ: R4_russian.jpg, R5_finn.jpg
+ФАЙЛ: 019.png
+ПРОМПТ: Use the attached reference images and keep the characters exactly as they look there (image 1 is the bearded Russian bather, image 2 is the blond Finn in a blue sauna hat). The Russian calmly splashes a ladle of water onto the hot stones, a huge explosion of steam; the Finn's eyes go wide. Warm painterly digital illustration, semi-realistic storybook style, expressive faces, soft cinematic lighting, rich saturated colors, detailed textures, clean soft outlines, 16:9 widescreen composition, no text, no letters, no captions, no watermark.
+
+===== 020  (предложения 46–48) =====
+ПРИКРЕПИТЬ: R4_russian.jpg, R5_finn.jpg
+ФАЙЛ: 020.png
+ПРОМПТ: Use the attached reference images and keep the characters exactly as they look there (image 1 is the bearded Russian bather, image 2 is the blond Finn in a blue sauna hat). The red-faced Finn escapes through the banya door while the Russian stays on the bench, blissful in thick steam. Warm painterly digital illustration, semi-realistic storybook style, expressive faces, soft cinematic lighting, rich saturated colors, detailed textures, clean soft outlines, 16:9 widescreen composition, no text, no letters, no captions, no watermark.
+
+===== 021  (предложения 49–50) =====
+ПРИКРЕПИТЬ: —
+ФАЙЛ: 021.png
+ПРОМПТ: Still life on a wooden bench: three bath brooms — birch, oak and juniper — with fresh leaves, soft steam, warm light. Warm painterly digital illustration, semi-realistic storybook style, expressive faces, soft cinematic lighting, rich saturated colors, detailed textures, clean soft outlines, 16:9 widescreen composition, no text, no letters, no captions, no watermark.
+
+===== 022  (предложения 51–53) =====
+ПРИКРЕПИТЬ: R4_russian.jpg
+ФАЙЛ: 022.png
+ПРОМПТ: Use the attached reference images and keep the characters exactly as they look there (image 1 is the bearded Russian bather). The Russian lies face down on a banya bench, blissful, while a bath master whips him with a birch broom; leaves fly through the steam. Warm painterly digital illustration, semi-realistic storybook style, expressive faces, soft cinematic lighting, rich saturated colors, detailed textures, clean soft outlines, 16:9 widescreen composition, no text, no letters, no captions, no watermark.
+
+===== 023  (предложения 54–55) =====
+ПРИКРЕПИТЬ: R4_russian.jpg
+ФАЙЛ: 023.png
+ПРОМПТ: Use the attached reference images and keep the characters exactly as they look there (image 1 is the bearded Russian bather). Outside the banya in winter, the Russian pours a wooden bucket of icy water over his head, splashes freezing in the air, an ice hole in the frozen river nearby. Warm painterly digital illustration, semi-realistic storybook style, expressive faces, soft cinematic lighting, rich saturated colors, detailed textures, clean soft outlines, 16:9 widescreen composition, no text, no letters, no captions, no watermark.
+
+===== 024  (предложения 56–58) =====
+ПРИКРЕПИТЬ: R4_russian.jpg
+ФАЙЛ: 024.png
+ПРОМПТ: Use the attached reference images and keep the characters exactly as they look there (image 1 is the bearded Russian bather). The Russian lies happily in the snow, steaming, arms behind his head as if on a beach vacation, a big smile. Warm painterly digital illustration, semi-realistic storybook style, expressive faces, soft cinematic lighting, rich saturated colors, detailed textures, clean soft outlines, 16:9 widescreen composition, no text, no letters, no captions, no watermark.
+
+===== 025  (предложения 59–60) =====
+ПРИКРЕПИТЬ: R1_kuzmich.jpg
+ФАЙЛ: 025.png
+ПРОМПТ: Use the attached reference images and keep the characters exactly as they look there (image 1 is Kuzmich (the little old house spirit with a white beard and red shirt)). Kuzmich as a strict teacher in a banya dressing room, holding a birch twig as a pointer, a wooden board behind him. Warm painterly digital illustration, semi-realistic storybook style, expressive faces, soft cinematic lighting, rich saturated colors, detailed textures, clean soft outlines, 16:9 widescreen composition, no text, no letters, no captions, no watermark.
+
+===== 026  (предложения 61–65) =====
+ПРИКРЕПИТЬ: R1_kuzmich.jpg
+ФАЙЛ: 026.png
+ПРОМПТ: Use the attached reference images and keep the characters exactly as they look there (image 1 is Kuzmich (the little old house spirit with a white beard and red shirt)). Kuzmich proudly wears an oversized white felt banya hat that covers his ears, comically serious. Warm painterly digital illustration, semi-realistic storybook style, expressive faces, soft cinematic lighting, rich saturated colors, detailed textures, clean soft outlines, 16:9 widescreen composition, no text, no letters, no captions, no watermark.
+
+===== 027  (предложения 66–69) =====
+ПРИКРЕПИТЬ: —
+ФАЙЛ: 027.png
+ПРОМПТ: A birch bath broom soaking in a wooden basin of hot water, steam rising; next to it a dry broom leaning against the wall like a sweeping broom. Warm painterly digital illustration, semi-realistic storybook style, expressive faces, soft cinematic lighting, rich saturated colors, detailed textures, clean soft outlines, 16:9 widescreen composition, no text, no letters, no captions, no watermark.
+
+===== 028  (предложения 70–74) =====
+ПРИКРЕПИТЬ: R4_russian.jpg
+ФАЙЛ: 028.png
+ПРОМПТ: Use the attached reference images and keep the characters exactly as they look there (image 1 is the bearded Russian bather). The Russian lies on the bench with a dreamy, loving face while being gently stroked with a birch broom, soft pink light, floating leaves. Warm painterly digital illustration, semi-realistic storybook style, expressive faces, soft cinematic lighting, rich saturated colors, detailed textures, clean soft outlines, 16:9 widescreen composition, no text, no letters, no captions, no watermark.
+
+===== 029  (предложения 75–78) =====
+ПРИКРЕПИТЬ: —
+ФАЙЛ: 029.png
+ПРОМПТ: Close-up of fresh birch branches with soft green leaves in summer sunlight, a meadow behind. Warm painterly digital illustration, semi-realistic storybook style, expressive faces, soft cinematic lighting, rich saturated colors, detailed textures, clean soft outlines, 16:9 widescreen composition, no text, no letters, no captions, no watermark.
+
+===== 030  (предложения 79–82) =====
+ПРИКРЕПИТЬ: R4_russian.jpg
+ФАЙЛ: 030.png
+ПРОМПТ: Use the attached reference images and keep the characters exactly as they look there (image 1 is the bearded Russian bather). A banya dressing room with red-faced men in towels drinking tea from a samovar, greeting each other cheerfully. Warm painterly digital illustration, semi-realistic storybook style, expressive faces, soft cinematic lighting, rich saturated colors, detailed textures, clean soft outlines, 16:9 widescreen composition, no text, no letters, no captions, no watermark.
+
+===== 031  (предложения 83–85) =====
+ПРИКРЕПИТЬ: —
+ФАЙЛ: 031.png
+ПРОМПТ: An old monk-chronicler writing an illuminated manuscript chronicle by candlelight in a wooden monastery cell. Warm painterly digital illustration, semi-realistic storybook style, expressive faces, soft cinematic lighting, rich saturated colors, detailed textures, clean soft outlines, 16:9 widescreen composition, no text, no letters, no captions, no watermark.
+
+===== 032  (предложения 86–89) =====
+ПРИКРЕПИТЬ: —
+ФАЙЛ: 032.png
+ПРОМПТ: Saint Andrew the Apostle in simple robes with a staff walks through a northern forest along a river towards an ancient wooden Slavic settlement. Warm painterly digital illustration, semi-realistic storybook style, expressive faces, soft cinematic lighting, rich saturated colors, detailed textures, clean soft outlines, 16:9 widescreen composition, no text, no letters, no captions, no watermark.
+
+===== 033  (предложения 90–97) =====
+ПРИКРЕПИТЬ: —
+ФАЙЛ: 033.png
+ПРОМПТ: Ancient Slavic wooden bathhouses by a river: men in towels whip themselves with branches in steam and pour cold water over themselves; Saint Andrew watches astonished from behind the bushes. Warm painterly digital illustration, semi-realistic storybook style, expressive faces, soft cinematic lighting, rich saturated colors, detailed textures, clean soft outlines, 16:9 widescreen composition, no text, no letters, no captions, no watermark.
+
+===== 034  (предложения 98–101) =====
+ПРИКРЕПИТЬ: —
+ФАЙЛ: 034.png
+ПРОМПТ: Saint Andrew in ancient Rome telling an amazed group of Romans in togas about the strange baths, gesturing dramatically. Warm painterly digital illustration, semi-realistic storybook style, expressive faces, soft cinematic lighting, rich saturated colors, detailed textures, clean soft outlines, 16:9 widescreen composition, no text, no letters, no captions, no watermark.
+
+===== 035  (предложения 102–103) =====
+ПРИКРЕПИТЬ: R3_english.jpg
+ФАЙЛ: 035.png
+ПРОМПТ: Use the attached reference images and keep the characters exactly as they look there (image 1 is the Englishman with a ginger mustache). Split image: on the left Saint Andrew with a shocked face, on the right the modern Englishman with exactly the same shocked face. Warm painterly digital illustration, semi-realistic storybook style, expressive faces, soft cinematic lighting, rich saturated colors, detailed textures, clean soft outlines, 16:9 widescreen composition, no text, no letters, no captions, no watermark.
+
+===== 036  (предложения 104–105) =====
+ПРИКРЕПИТЬ: R1_kuzmich.jpg
+ФАЙЛ: 036.png
+ПРОМПТ: Use the attached reference images and keep the characters exactly as they look there (image 1 is Kuzmich (the little old house spirit with a white beard and red shirt)). Kuzmich raises a finger dramatically — «hold on!» — with a theatrical face, golden glow. Warm painterly digital illustration, semi-realistic storybook style, expressive faces, soft cinematic lighting, rich saturated colors, detailed textures, clean soft outlines, 16:9 widescreen composition, no text, no letters, no captions, no watermark.
+
+===== 037  (предложения 106) =====
+ПРИКРЕПИТЬ: —
+ФАЙЛ: 037.png
+ПРОМПТ: Ancient Greek historian Herodotus writing on a papyrus scroll by an oil lamp. Warm painterly digital illustration, semi-realistic storybook style, expressive faces, soft cinematic lighting, rich saturated colors, detailed textures, clean soft outlines, 16:9 widescreen composition, no text, no letters, no captions, no watermark.
+
+===== 038  (предложения 107–110) =====
+ПРИКРЕПИТЬ: —
+ФАЙЛ: 038.png
+ПРОМПТ: Ancient Scythian nomads in a felt tent around glowing red-hot stones, throwing seeds onto them, thick smoke, the Scythians laughing and howling with joy. Warm painterly digital illustration, semi-realistic storybook style, expressive faces, soft cinematic lighting, rich saturated colors, detailed textures, clean soft outlines, 16:9 widescreen composition, no text, no letters, no captions, no watermark.
+
+===== 039  (предложения 111–112) =====
+ПРИКРЕПИТЬ: R1_kuzmich.jpg
+ФАЙЛ: 039.png
+ПРОМПТ: Use the attached reference images and keep the characters exactly as they look there (image 1 is Kuzmich (the little old house spirit with a white beard and red shirt)). Kuzmich smirks at the viewer and wags a finger, slightly embarrassed. Warm painterly digital illustration, semi-realistic storybook style, expressive faces, soft cinematic lighting, rich saturated colors, detailed textures, clean soft outlines, 16:9 widescreen composition, no text, no letters, no captions, no watermark.
+
+===== 040  (предложения 113–119) =====
+ПРИКРЕПИТЬ: R1_kuzmich.jpg
+ФАЙЛ: 040.png
+ПРОМПТ: Use the attached reference images and keep the characters exactly as they look there (image 1 is Kuzmich (the little old house spirit with a white beard and red shirt)). At night Kuzmich peeks out from behind a Russian stove holding a smartphone and reading comments, its glow on his face. Warm painterly digital illustration, semi-realistic storybook style, expressive faces, soft cinematic lighting, rich saturated colors, detailed textures, clean soft outlines, 16:9 widescreen composition, no text, no letters, no captions, no watermark.
+
+===== 041  (предложения 120–121) =====
+ПРИКРЕПИТЬ: —
+ФАЙЛ: 041.png
+ПРОМПТ: The court of a princely wooden fortress in 10th-century Kievan Rus, warriors, wooden towers. Warm painterly digital illustration, semi-realistic storybook style, expressive faces, soft cinematic lighting, rich saturated colors, detailed textures, clean soft outlines, 16:9 widescreen composition, no text, no letters, no captions, no watermark.
+
+===== 042  (предложения 122–124) =====
+ПРИКРЕПИТЬ: —
+ФАЙЛ: 042.png
+ПРОМПТ: Drevlyan envoys in fur hats bowing with gifts before Princess Olga, who sits on a wooden throne in a red robe and a crown. Warm painterly digital illustration, semi-realistic storybook style, expressive faces, soft cinematic lighting, rich saturated colors, detailed textures, clean soft outlines, 16:9 widescreen composition, no text, no letters, no captions, no watermark.
+
+===== 043  (предложения 125–126) =====
+ПРИКРЕПИТЬ: —
+ФАЙЛ: 043.png
+ПРОМПТ: Princess Olga smiles coldly and gestures politely towards a wooden bathhouse. Warm painterly digital illustration, semi-realistic storybook style, expressive faces, soft cinematic lighting, rich saturated colors, detailed textures, clean soft outlines, 16:9 widescreen composition, no text, no letters, no captions, no watermark.
+
+===== 044  (предложения 127–130) =====
+ПРИКРЕПИТЬ: —
+ФАЙЛ: 044.png
+ПРОМПТ: A wooden bathhouse burning at night, flames and sparks, the door barred with a log. Warm painterly digital illustration, semi-realistic storybook style, expressive faces, soft cinematic lighting, rich saturated colors, detailed textures, clean soft outlines, 16:9 widescreen composition, no text, no letters, no captions, no watermark.
+
+===== 045  (предложения 131–135) =====
+ПРИКРЕПИТЬ: —
+ФАЙЛ: 045.png
+ПРОМПТ: A bride in a white embroidered dress with her girlfriends in a banya dressing room, unbraiding her long braid, singing and crying. Warm painterly digital illustration, semi-realistic storybook style, expressive faces, soft cinematic lighting, rich saturated colors, detailed textures, clean soft outlines, 16:9 widescreen composition, no text, no letters, no captions, no watermark.
+
+===== 046  (предложения 136–140) =====
+ПРИКРЕПИТЬ: —
+ФАЙЛ: 046.png
+ПРОМПТ: A Saturday in a Russian village: a cheerful queue of men with towels and brooms in front of a banya, chatting and gossiping. Warm painterly digital illustration, semi-realistic storybook style, expressive faces, soft cinematic lighting, rich saturated colors, detailed textures, clean soft outlines, 16:9 widescreen composition, no text, no letters, no captions, no watermark.
+
+===== 047  (предложения 141–146) =====
+ПРИКРЕПИТЬ: —
+ФАЙЛ: 047.png
+ПРОМПТ: Interior of a «black» banya with no chimney: walls black with soot, smoke escaping through a small window and the door. Warm painterly digital illustration, semi-realistic storybook style, expressive faces, soft cinematic lighting, rich saturated colors, detailed textures, clean soft outlines, 16:9 widescreen composition, no text, no letters, no captions, no watermark.
+
+===== 048  (предложения 147–150) =====
+ПРИКРЕПИТЬ: —
+ФАЙЛ: 048.png
+ПРОМПТ: An old village healer with herbs in a dark banya; girls telling fortunes with a candle and a mirror in the corner. Warm painterly digital illustration, semi-realistic storybook style, expressive faces, soft cinematic lighting, rich saturated colors, detailed textures, clean soft outlines, 16:9 widescreen composition, no text, no letters, no captions, no watermark.
+
+===== 049  (предложения 151–154) =====
+ПРИКРЕПИТЬ: R2_bannik.jpg
+ФАЙЛ: 049.png
+ПРОМПТ: Use the attached reference images and keep the characters exactly as they look there (image 1 is Bannik (the green bathhouse spirit)). An eerie banya at night under the moon, the door ajar, two glowing eyes inside — Bannik. Warm painterly digital illustration, semi-realistic storybook style, expressive faces, soft cinematic lighting, rich saturated colors, detailed textures, clean soft outlines, 16:9 widescreen composition, no text, no letters, no captions, no watermark.
+
+===== 050  (предложения 155–160) =====
+ПРИКРЕПИТЬ: —
+ФАЙЛ: 050.png
+ПРОМПТ: A banya dressing room at night: a small cross hangs on a hook by the door, and a village boy with a lantern is afraid to step into the dark steam room. Warm painterly digital illustration, semi-realistic storybook style, expressive faces, soft cinematic lighting, rich saturated colors, detailed textures, clean soft outlines, 16:9 widescreen composition, no text, no letters, no captions, no watermark.
+
+===== 051  (предложения 161–167) =====
+ПРИКРЕПИТЬ: R2_bannik.jpg
+ФАЙЛ: 051.png
+ПРОМПТ: Use the attached reference images and keep the characters exactly as they look there (image 1 is Bannik (the green bathhouse spirit)). At night a bucket of water, a bar of soap and a birch broom are left on the bench as an offering; Bannik sits in the steam waiting for his guests. Warm painterly digital illustration, semi-realistic storybook style, expressive faces, soft cinematic lighting, rich saturated colors, detailed textures, clean soft outlines, 16:9 widescreen composition, no text, no letters, no captions, no watermark.
+
+===== 052  (предложения 168–170) =====
+ПРИКРЕПИТЬ: R1_kuzmich.jpg, R2_bannik.jpg
+ФАЙЛ: 052.png
+ПРОМПТ: Use the attached reference images and keep the characters exactly as they look there (image 1 is Kuzmich (the little old house spirit with a white beard and red shirt), image 2 is Bannik (the green bathhouse spirit)). Bannik grins menacingly in thick steam; Kuzmich rolls his eyes in the doorway. Warm painterly digital illustration, semi-realistic storybook style, expressive faces, soft cinematic lighting, rich saturated colors, detailed textures, clean soft outlines, 16:9 widescreen composition, no text, no letters, no captions, no watermark.
+
+===== 053  (предложения 171–174) =====
+ПРИКРЕПИТЬ: —
+ФАЙЛ: 053.png
+ПРОМПТ: Adam Olearius, a 17th-century German scholar in a black coat and a wide feathered hat, rides with an embassy caravan into snowy 17th-century Moscow. Warm painterly digital illustration, semi-realistic storybook style, expressive faces, soft cinematic lighting, rich saturated colors, detailed textures, clean soft outlines, 16:9 widescreen composition, no text, no letters, no captions, no watermark.
+
+===== 054  (предложения 175–176) =====
+ПРИКРЕПИТЬ: —
+ФАЙЛ: 054.png
+ПРОМПТ: Adam Olearius writing a book with a quill at a wooden desk, candlelight, maps around him. Warm painterly digital illustration, semi-realistic storybook style, expressive faces, soft cinematic lighting, rich saturated colors, detailed textures, clean soft outlines, 16:9 widescreen composition, no text, no letters, no captions, no watermark.
+
+===== 055  (предложения 177–181) =====
+ПРИКРЕПИТЬ: —
+ФАЙЛ: 055.png
+ПРОМПТ: 17th-century Russian villagers in towels run out of a steaming banya and roll in the snow, pouring water on each other; Olearius watches astonished, holding his quill. Warm painterly digital illustration, semi-realistic storybook style, expressive faces, soft cinematic lighting, rich saturated colors, detailed textures, clean soft outlines, 16:9 widescreen composition, no text, no letters, no captions, no watermark.
+
+===== 056  (предложения 182–187) =====
+ПРИКРЕПИТЬ: —
+ФАЙЛ: 056.png
+ПРОМПТ: Olearius drops his quill in shock while the Kremlin towers in the background are completely ignored. Warm painterly digital illustration, semi-realistic storybook style, expressive faces, soft cinematic lighting, rich saturated colors, detailed textures, clean soft outlines, 16:9 widescreen composition, no text, no letters, no captions, no watermark.
+
+===== 057  (предложения 188–190) =====
+ПРИКРЕПИТЬ: —
+ФАЙЛ: 057.png
+ПРОМПТ: An antique illustrated world map with small drawings of steam baths in different countries, no text. Warm painterly digital illustration, semi-realistic storybook style, expressive faces, soft cinematic lighting, rich saturated colors, detailed textures, clean soft outlines, 16:9 widescreen composition, no text, no letters, no captions, no watermark.
+
+===== 058  (предложения 191) =====
+ПРИКРЕПИТЬ: —
+ФАЙЛ: 058.png
+ПРОМПТ: Ancient Roman thermae: marble columns, a steaming pool, Romans relaxing. Warm painterly digital illustration, semi-realistic storybook style, expressive faces, soft cinematic lighting, rich saturated colors, detailed textures, clean soft outlines, 16:9 widescreen composition, no text, no letters, no captions, no watermark.
+
+===== 059  (предложения 192) =====
+ПРИКРЕПИТЬ: —
+ФАЙЛ: 059.png
+ПРОМПТ: Interior of a Turkish hammam: a marble dome with star-shaped windows, beams of light, steam. Warm painterly digital illustration, semi-realistic storybook style, expressive faces, soft cinematic lighting, rich saturated colors, detailed textures, clean soft outlines, 16:9 widescreen composition, no text, no letters, no captions, no watermark.
+
+===== 060  (предложения 193) =====
+ПРИКРЕПИТЬ: —
+ФАЙЛ: 060.png
+ПРОМПТ: A Finnish wooden sauna on the shore of a forest lake in summer, steam from the door. Warm painterly digital illustration, semi-realistic storybook style, expressive faces, soft cinematic lighting, rich saturated colors, detailed textures, clean soft outlines, 16:9 widescreen composition, no text, no letters, no captions, no watermark.
+
+===== 061  (предложения 194) =====
+ПРИКРЕПИТЬ: —
+ФАЙЛ: 061.png
+ПРОМПТ: A Native American sweat lodge made of bent branches and hides, red-hot stones carried in. Warm painterly digital illustration, semi-realistic storybook style, expressive faces, soft cinematic lighting, rich saturated colors, detailed textures, clean soft outlines, 16:9 widescreen composition, no text, no letters, no captions, no watermark.
+
+===== 062  (предложения 195) =====
+ПРИКРЕПИТЬ: —
+ФАЙЛ: 062.png
+ПРОМПТ: An Aztec temazcal: a stone dome sweat bath, warm light from the entrance, tropical plants. Warm painterly digital illustration, semi-realistic storybook style, expressive faces, soft cinematic lighting, rich saturated colors, detailed textures, clean soft outlines, 16:9 widescreen composition, no text, no letters, no captions, no watermark.
+
+===== 063  (предложения 196–197) =====
+ПРИКРЕПИТЬ: —
+ФАЙЛ: 063.png
+ПРОМПТ: A merry medieval European public bathhouse: people in wooden tubs eating and laughing. Warm painterly digital illustration, semi-realistic storybook style, expressive faces, soft cinematic lighting, rich saturated colors, detailed textures, clean soft outlines, 16:9 widescreen composition, no text, no letters, no captions, no watermark.
+
+===== 064  (предложения 198–199) =====
+ПРИКРЕПИТЬ: —
+ФАЙЛ: 064.png
+ПРОМПТ: A plague doctor in a beak mask stands in front of a closed medieval bathhouse, gloomy. Warm painterly digital illustration, semi-realistic storybook style, expressive faces, soft cinematic lighting, rich saturated colors, detailed textures, clean soft outlines, 16:9 widescreen composition, no text, no letters, no captions, no watermark.
+
+===== 065  (предложения 200–202) =====
+ПРИКРЕПИТЬ: —
+ФАЙЛ: 065.png
+ПРОМПТ: A boarded-up medieval bathhouse; next to it European nobles in powdered wigs spray perfume instead of washing. Warm painterly digital illustration, semi-realistic storybook style, expressive faces, soft cinematic lighting, rich saturated colors, detailed textures, clean soft outlines, 16:9 widescreen composition, no text, no letters, no captions, no watermark.
+
+===== 066  (предложения 203–205) =====
+ПРИКРЕПИТЬ: —
+ФАЙЛ: 066.png
+ПРОМПТ: An endless snowy Russian taiga to the horizon and a huge woodpile next to a village banya. Warm painterly digital illustration, semi-realistic storybook style, expressive faces, soft cinematic lighting, rich saturated colors, detailed textures, clean soft outlines, 16:9 widescreen composition, no text, no letters, no captions, no watermark.
+
+===== 067  (предложения 206–207) =====
+ПРИКРЕПИТЬ: R1_kuzmich.jpg
+ФАЙЛ: 067.png
+ПРОМПТ: Use the attached reference images and keep the characters exactly as they look there (image 1 is Kuzmich (the little old house spirit with a white beard and red shirt)). Kuzmich hugs the corner of a log banya protectively, defiant face. Warm painterly digital illustration, semi-realistic storybook style, expressive faces, soft cinematic lighting, rich saturated colors, detailed textures, clean soft outlines, 16:9 widescreen composition, no text, no letters, no captions, no watermark.
+
+===== 068  (предложения 208–210) =====
+ПРИКРЕПИТЬ: —
+ФАЙЛ: 068.png
+ПРОМПТ: Peter the Great, very tall, with a tax collector at a peasant's banya, the collector holding out his palm for coins. Warm painterly digital illustration, semi-realistic storybook style, expressive faces, soft cinematic lighting, rich saturated colors, detailed textures, clean soft outlines, 16:9 widescreen composition, no text, no letters, no captions, no watermark.
+
+===== 069  (предложения 211–213) =====
+ПРИКРЕПИТЬ: —
+ФАЙЛ: 069.png
+ПРОМПТ: A peasant sighs and drops coins into the collector's palm, then sits blissfully in the steam. Warm painterly digital illustration, semi-realistic storybook style, expressive faces, soft cinematic lighting, rich saturated colors, detailed textures, clean soft outlines, 16:9 widescreen composition, no text, no letters, no captions, no watermark.
+
+===== 070  (предложения 214–218) =====
+ПРИКРЕПИТЬ: —
+ФАЙЛ: 070.png
+ПРОМПТ: António Ribeiro Sanches, an 18th-century Portuguese physician in a white wig, writes a treatise on Russian baths at a desk. Warm painterly digital illustration, semi-realistic storybook style, expressive faces, soft cinematic lighting, rich saturated colors, detailed textures, clean soft outlines, 16:9 widescreen composition, no text, no letters, no captions, no watermark.
+
+===== 071  (предложения 219–221) =====
+ПРИКРЕПИТЬ: —
+ФАЙЛ: 071.png
+ПРОМПТ: European aristocrats in powdered wigs read a book with polite interest, then powder their wigs in a cloud of white powder. Warm painterly digital illustration, semi-realistic storybook style, expressive faces, soft cinematic lighting, rich saturated colors, detailed textures, clean soft outlines, 16:9 widescreen composition, no text, no letters, no captions, no watermark.
+
+===== 072  (предложения 222–227) =====
+ПРИКРЕПИТЬ: —
+ФАЙЛ: 072.png
+ПРОМПТ: The grand hall of a luxurious 19th-century Moscow bathhouse: marble columns, ornate ceiling, a large pool. Warm painterly digital illustration, semi-realistic storybook style, expressive faces, soft cinematic lighting, rich saturated colors, detailed textures, clean soft outlines, 16:9 widescreen composition, no text, no letters, no captions, no watermark.
+
+===== 073  (предложения 224–225) =====
+ПРИКРЕПИТЬ: —
+ФАЙЛ: 073.png
+ПРОМПТ: A 19th-century actor presents a velvet box of diamonds to his wife in a theatre dressing room. Warm painterly digital illustration, semi-realistic storybook style, expressive faces, soft cinematic lighting, rich saturated colors, detailed textures, clean soft outlines, 16:9 widescreen composition, no text, no letters, no captions, no watermark.
+
+===== 074  (предложения 228–229) =====
+ПРИКРЕПИТЬ: —
+ФАЙЛ: 074.png
+ПРОМПТ: 19th-century gentlemen with curly hair and long sideburns relaxing in towels in a grand marble bath hall. Warm painterly digital illustration, semi-realistic storybook style, expressive faces, soft cinematic lighting, rich saturated colors, detailed textures, clean soft outlines, 16:9 widescreen composition, no text, no letters, no captions, no watermark.
+
+===== 075  (предложения 230–235) =====
+ПРИКРЕПИТЬ: R1_kuzmich.jpg
+ФАЙЛ: 075.png
+ПРОМПТ: Use the attached reference images and keep the characters exactly as they look there (image 1 is Kuzmich (the little old house spirit with a white beard and red shirt)). Finnish men in a lakeside sauna happily raising a big golden trophy; in the corner Kuzmich watches with a jealous face. Warm painterly digital illustration, semi-realistic storybook style, expressive faces, soft cinematic lighting, rich saturated colors, detailed textures, clean soft outlines, 16:9 widescreen composition, no text, no letters, no captions, no watermark.
+
+===== 076  (предложения 236–240) =====
+ПРИКРЕПИТЬ: —
+ФАЙЛ: 076.png
+ПРОМПТ: A cosy Soviet-style apartment on New Year's Eve: a family watching an old TV, a salad bowl and tangerines on the table, a snowy window, a decorated fir tree. Warm painterly digital illustration, semi-realistic storybook style, expressive faces, soft cinematic lighting, rich saturated colors, detailed textures, clean soft outlines, 16:9 widescreen composition, no text, no letters, no captions, no watermark.
+
+===== 077  (предложения 241–242) =====
+ПРИКРЕПИТЬ: —
+ФАЙЛ: 077.png
+ПРОМПТ: A passenger plane flying over a snowy city at night; inside, a sleepy man in a towel is snoring in his seat. Warm painterly digital illustration, semi-realistic storybook style, expressive faces, soft cinematic lighting, rich saturated colors, detailed textures, clean soft outlines, 16:9 widescreen composition, no text, no letters, no captions, no watermark.
+
+===== 078  (предложения 243–245) =====
+ПРИКРЕПИТЬ: R1_kuzmich.jpg
+ФАЙЛ: 078.png
+ПРОМПТ: Use the attached reference images and keep the characters exactly as they look there (image 1 is Kuzmich (the little old house spirit with a white beard and red shirt)). Kuzmich as a judge with a gavel at a wooden table, a set of scales beside him. Warm painterly digital illustration, semi-realistic storybook style, expressive faces, soft cinematic lighting, rich saturated colors, detailed textures, clean soft outlines, 16:9 widescreen composition, no text, no letters, no captions, no watermark.
+
+===== 079  (предложения 246–250) =====
+ПРИКРЕПИТЬ: —
+ФАЙЛ: 079.png
+ПРОМПТ: Finnish scientists in lab coats with charts next to a group of older men in a sauna. Warm painterly digital illustration, semi-realistic storybook style, expressive faces, soft cinematic lighting, rich saturated colors, detailed textures, clean soft outlines, 16:9 widescreen composition, no text, no letters, no captions, no watermark.
+
+===== 080  (предложения 251–253) =====
+ПРИКРЕПИТЬ: —
+ФАЙЛ: 080.png
+ПРОМПТ: A healthy man jumps happily into an ice hole after the banya, and a glowing heart symbol above him. Warm painterly digital illustration, semi-realistic storybook style, expressive faces, soft cinematic lighting, rich saturated colors, detailed textures, clean soft outlines, 16:9 widescreen composition, no text, no letters, no captions, no watermark.
+
+===== 081  (предложения 254–256) =====
+ПРИКРЕПИТЬ: —
+ФАЙЛ: 081.png
+ПРОМПТ: A bottle on a banya bench with a red warning glow, a doctor wagging his finger. Warm painterly digital illustration, semi-realistic storybook style, expressive faces, soft cinematic lighting, rich saturated colors, detailed textures, clean soft outlines, 16:9 widescreen composition, no text, no letters, no captions, no watermark.
+
+===== 082  (предложения 257–260) =====
+ПРИКРЕПИТЬ: R1_kuzmich.jpg
+ФАЙЛ: 082.png
+ПРОМПТ: Use the attached reference images and keep the characters exactly as they look there (image 1 is Kuzmich (the little old house spirit with a white beard and red shirt)). Kuzmich holds a long scroll checklist, wise and caring, with a doctor beside him. Warm painterly digital illustration, semi-realistic storybook style, expressive faces, soft cinematic lighting, rich saturated colors, detailed textures, clean soft outlines, 16:9 widescreen composition, no text, no letters, no captions, no watermark.
+
+===== 083  (предложения 261–268) =====
+ПРИКРЕПИТЬ: R1_kuzmich.jpg
+ФАЙЛ: 083.png
+ПРОМПТ: Use the attached reference images and keep the characters exactly as they look there (image 1 is Kuzmich (the little old house spirit with a white beard and red shirt)). At sunset Kuzmich sits on the roof of a Russian banya, looking philosophically at the snowy forest. Warm painterly digital illustration, semi-realistic storybook style, expressive faces, soft cinematic lighting, rich saturated colors, detailed textures, clean soft outlines, 16:9 widescreen composition, no text, no letters, no captions, no watermark.
+
+===== 084  (предложения 269–273) =====
+ПРИКРЕПИТЬ: R3_english.jpg
+ФАЙЛ: 084.png
+ПРОМПТ: Use the attached reference images and keep the characters exactly as they look there (image 1 is the Englishman with a ginger mustache). A London back garden with a small Russian log banya: the Englishman in a towel steams happily while neighbours peek over the fence with phones, and a police car flashes in the street. Warm painterly digital illustration, semi-realistic storybook style, expressive faces, soft cinematic lighting, rich saturated colors, detailed textures, clean soft outlines, 16:9 widescreen composition, no text, no letters, no captions, no watermark.
+
+===== 085  (предложения 274–275) =====
+ПРИКРЕПИТЬ: R2_bannik.jpg
+ФАЙЛ: 085.png
+ПРОМПТ: Use the attached reference images and keep the characters exactly as they look there (image 1 is Bannik (the green bathhouse spirit)). A banya at midnight, moonlight, Bannik waiting inside on the bench with a welcoming creepy smile. Warm painterly digital illustration, semi-realistic storybook style, expressive faces, soft cinematic lighting, rich saturated colors, detailed textures, clean soft outlines, 16:9 widescreen composition, no text, no letters, no captions, no watermark.
+
+===== 086  (предложения 276–277) =====
+ПРИКРЕПИТЬ: —
+ФАЙЛ: 086.png
+ПРОМПТ: Oymyakon in extreme cold, −71 °C: a frozen village in icy fog, children in fur coats walking to school. Warm painterly digital illustration, semi-realistic storybook style, expressive faces, soft cinematic lighting, rich saturated colors, detailed textures, clean soft outlines, 16:9 widescreen composition, no text, no letters, no captions, no watermark.
+
+===== 087  (предложения 278–280) =====
+ПРИКРЕПИТЬ: R1_kuzmich.jpg, R2_bannik.jpg
+ФАЙЛ: 087.png
+ПРОМПТ: Use the attached reference images and keep the characters exactly as they look there (image 1 is Kuzmich (the little old house spirit with a white beard and red shirt), image 2 is Bannik (the green bathhouse spirit)). Kuzmich mischievously holds a pair of socks behind his back; in the background Bannik shakes his birch broom at him. Warm painterly digital illustration, semi-realistic storybook style, expressive faces, soft cinematic lighting, rich saturated colors, detailed textures, clean soft outlines, 16:9 widescreen composition, no text, no letters, no captions, no watermark.

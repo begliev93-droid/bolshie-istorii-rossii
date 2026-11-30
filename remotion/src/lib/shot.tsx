@@ -20,7 +20,7 @@ export const useShot = () => useContext(ShotCtx);
 export const sentenceFrame = (S: Sentence[], k: number, t = 0) => Math.round((PAD + S[k].start + t) * FPS);
 
 export function layout(shots: ShotDef[], S: Sentence[], total: number) {
-  const starts = shots.map((sh, i) => (i === 0 ? 0 : Math.round((PAD + S[sh.s].start + (sh.t ?? 0) - LEAD) * FPS)));
+  const starts = shots.map((sh, i) => (i === 0 && sh.s === 0 ? 0 : Math.round((PAD + S[sh.s].start + (sh.t ?? 0) - LEAD) * FPS)));
   return shots.map((sh, i) => {
     const from = starts[i];
     const to = i + 1 < shots.length ? starts[i + 1] : total;

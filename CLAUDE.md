@@ -8,4 +8,6 @@
 - [x] Шаг 1 анализ (транскрипты и кадры образца недоступны из облака — YouTube требует вход)
 - [x] Шаг 2 идеи (ideas.md)
 - [x] Шаг 3 сценарий: videos/01-banya (script.md, voice.txt)
-- [ ] Шаг 4 озвучка → sentences.ts
+- [x] Шаг 4 озвучка: audio/voice_raw.mp3 (12:18), sentences.ts (281 предл., tools/align.py), voice.wav = loudnorm −16 (не в git, пересоздать: ffmpeg -i voice_raw.mp3 -af loudnorm=I=-16:TP=-1.5:LRA=11 -ar 48000 voice.wav)
+- [ ] Музыка/SFX — решение
+- [ ] Шаг 5 анимация

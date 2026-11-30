@@ -9,6 +9,7 @@ import {SHOTS_REST} from './ch/rest';
 import {Outro} from './ch/outro';
 import {SfxTrack} from './ch/sfx';
 import {Demo, DEMO_DUR} from './ch/demo';
+import {Thumb} from './ch/thumb';
 
 const ALL = [...ch1, ...SHOTS_REST];
 const TOTAL = Math.ceil((PAD + AUDIO_DURATION + TAIL) * FPS);
@@ -43,6 +44,7 @@ export const Banya01: React.FC<{lang: Lang; muted?: boolean}> = ({lang, muted}) 
 export const RemotionRoot: React.FC = () => (
   <>
     <Composition id="Banya01" component={Banya01} durationInFrames={TOTAL} fps={FPS} width={1920} height={1080} defaultProps={{lang: 'ru' as Lang, muted: false}} />
+    <Composition id="Thumb" component={(p: any) => <FontGate><Thumb {...p} /></FontGate>} durationInFrames={1} fps={FPS} width={1280} height={720} defaultProps={{l1: 'БАНЯ', l2: 'ПРИ −30°', l3: 'ЗАЧЕМ?'}} />
     <Composition id="Demo" component={() => <FontGate><Demo /></FontGate>} durationInFrames={DEMO_DUR} fps={FPS} width={1920} height={1080} />
   </>
 );

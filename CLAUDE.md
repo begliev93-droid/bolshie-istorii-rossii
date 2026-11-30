@@ -14,3 +14,4 @@
 - [x] Шаг 5 анимация: SVG-версия, все 281 предложение (src/ch/ch1–ch5.tsx, 280 кадров). Звук: синтез ffmpeg (public/sfx, без Content ID) — Pixabay недоступен из контейнера (Cloudflare + cdn закрыт)
 - [x] Шаг 6 рендер: remotion/out/banya01_final.mp4 (1080p30, 12:21.6, −14 LUFS, TP −1.6; не в git, ~230 МБ). Рендер 1080p ≈ 40 мин на 4 ядрах
 - [x] Шаг 7–8: thumb/thumb_A|B|C.jpg (композиция Thumb), youtube.txt
+- [x] Канал: channel/ (channel.md — название, описание, ключевые слова, инструкция; banner_2560x1440.png, avatar_800.png — композиции Banner/Avatar). Слоган: «Любишь Россию — подписывайся!»

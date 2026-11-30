@@ -11,11 +11,11 @@
 > Warm painterly digital illustration, semi-realistic storybook style, expressive faces, soft cinematic lighting, rich saturated colors, detailed textures, clean soft outlines, 16:9 widescreen composition, no text, no letters, no captions, no watermark.
 
 ## Референсы персонажей
-- **R1 Кузьмич (рассказчик):** Full-body character sheet of Kuzmich, a small Russian house spirit (domovoi): a tiny old man about one meter tall with an oversized head, a huge fluffy white beard, bushy white eyebrows, rosy cheeks, kind mischievous eyes, red embroidered linen kosovorotka shirt with a yellow woven sash, grey-blue trousers, bast shoes (lapti). He is surrounded by a soft warm golden glow. Front view and three-quarter view on a plain warm background.
-- **R2 Банник:** Full-body character sheet of Bannik, the Russian bathhouse spirit: a small old man with greenish-grey skin, a long wet tangled grey-green beard, a white felt banya hat, a sly grin, holding a birch bath broom, wisps of steam around him. Plain background.
-- **R3 Англичанин:** Character sheet of a thin pale Englishman in his 40s with ginger hair and a ginger mustache, wearing only a white towel around his waist. Plain background.
-- **R4 Русский парильщик:** Character sheet of a burly cheerful Russian man in his 40s with a thick brown beard, a white felt banya hat and a white towel around his waist. Plain background.
-- **R5 Финн:** Character sheet of a tall blond Finnish man with a short blond beard, a light-blue felt sauna hat and a white towel around his waist. Plain background.
+- **R1 Кузьмич (рассказчик)** — ✅ утверждён (refs/R1_kuzmich.jpg: лысина, белые волосы по бокам, борода-облако, красная рубаха, жёлтый кушак, лапти, золотое свечение): Full-body character sheet of Kuzmich, a small Russian house spirit (domovoi): a tiny old man about one meter tall with an oversized head, a huge fluffy white beard, bushy white eyebrows, rosy cheeks, kind mischievous eyes, red embroidered linen kosovorotka shirt with a yellow woven sash, grey-blue trousers, bast shoes (lapti). He is surrounded by a soft warm golden glow. Front view and three-quarter view on a plain warm background.
+- **R2 Банник** — ✅ refs/R2_bannik.jpg: Full-body character sheet of Bannik, the Russian bathhouse spirit: a small old man with greenish-grey skin, a long wet tangled grey-green beard, a white felt banya hat, a sly grin, holding a birch bath broom, wisps of steam around him. Plain background.
+- **R3 Англичанин** — ✅ refs/R3_english.jpg: Character sheet of a thin pale Englishman in his 40s with ginger hair and a ginger mustache, wearing only a white towel around his waist. Plain background.
+- **R4 Русский парильщик** — ✅ refs/R4_russian.jpg: Character sheet of a burly cheerful Russian man in his 40s with a thick brown beard, a white felt banya hat and a white towel around his waist. Plain background.
+- **R5 Финн** — ✅ refs/R5_finn.jpg: Character sheet of a tall blond Finnish man with a short blond beard, a light-blue felt sauna hat and a white towel around his waist. Plain background.
 
 ## Кадры (№ — предложения — промпт)
 | № | Предл. | Промпт (+ STYLE) |

@@ -20,5 +20,5 @@
 - [x] Шаг 3 сценарий: videos/02-oymyakon (script.md, voice.txt; факты — Википедия ru/en, 02.12)
 - [x] Шаг 4 озвучка: audio/voice_raw.mp3 (9:38, −14,8 LUFS), sentences.ts (216 предл.). ⚠ последнее слово «Оймяконские» обрезано — ждём перегенерацию концовки (213–215)
 - [x] Шаг 6 рендер: remotion/out/oymyakon02_final.mp4 (1080p30, 9:41.9, −14 LUFS, TP −2.2; на обрезанном последнем слове — затухание 0,18 с). Рендер ≈ 30 мин
-- [ ] Шаг 7–8 превью + youtube.txt
+- [x] Шаг 7–8: videos/02-oymyakon/thumb/thumb_A|B|C.jpg (композиция Thumb02), youtube.txt
 - [x] Шаг 5 анимация: remotion/src/ch02 (o1, o2, sfx02, index), композиция Oymyakon02. Новое в библиотеке: lib/animals.tsx (Beast: лошадь/корова/бык), lib/yakut.tsx (сцены Якутии), Puppet.frost, lib/sfxlib.tsx (общий SFX)

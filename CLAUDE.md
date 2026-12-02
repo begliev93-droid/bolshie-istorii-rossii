@@ -15,3 +15,7 @@
 - [x] Шаг 6 рендер: remotion/out/banya01_final.mp4 (1080p30, 12:21.6, −14 LUFS, TP −1.6; не в git, ~230 МБ). Рендер 1080p ≈ 40 мин на 4 ядрах
 - [x] Шаг 7–8: thumb/thumb_A|B|C.jpg (композиция Thumb), youtube.txt
 - [x] Канал: channel/ (channel.md — название, описание, ключевые слова, инструкция; banner_2560x1440.png, avatar_800.png — композиции Banner/Avatar). Слоган: «Любишь Россию — подписывайся!»
+
+## Видео 02 — Оймякон
+- [x] Шаг 3 сценарий: videos/02-oymyakon (script.md, voice.txt; факты — Википедия ru/en, 02.12)
+- [ ] Шаг 4 озвучка

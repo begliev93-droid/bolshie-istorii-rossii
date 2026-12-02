@@ -1,11 +1,9 @@
 import React from 'react';
-import {Audio, Sequence, staticFile} from 'remotion';
-import {FPS, PAD, layout, ShotDef} from '../lib/shot';
+import type {ShotDef} from '../lib/shot';
+import {SfxGeneric, Snd} from '../lib/sfxlib';
 import {sentences as S, AUDIO_DURATION} from '../sentences-01';
 
 // Звуки синтезированы (public/sfx, ffmpeg) — без Content ID. Громкость: SFX ≈ −20…−24 дБ под голосом, атмосфера ≈ −32 дБ.
-type Snd = 'hiss' | 'whoosh' | 'thump' | 'slap' | 'crunch' | 'pop' | 'ding' | 'coin' | 'stamp' | 'splash' | 'ring';
-const VOL: Record<Snd, number> = {hiss: 0.16, whoosh: 0.14, thump: 0.18, slap: 0.12, crunch: 0.14, pop: 0.1, ding: 0.1, coin: 0.12, stamp: 0.18, splash: 0.15, ring: 0.12};
 // [предложение, доля внутри него, звук]
 const EV: [number, number, Snd][] = [
   [3, 0.4, 'thump'], [3, 0.45, 'whoosh'], [5, 0.15, 'crunch'], [7, 0, 'crunch'], [8, 0.35, 'ring'], [11, 0.75, 'stamp'], [13, 0.4, 'whoosh'], [14, 0.3, 'ding'],
@@ -31,35 +29,6 @@ const AMB: [number, number, 'amb_wind' | 'amb_fire', number][] = [
   [114, 114, 'amb_wind', 0.04], [117, 119, 'amb_fire', 0.025], [129, 129, 'amb_fire', 0.08], [141, 150, 'amb_fire', 0.03], [151, 160, 'amb_wind', 0.045],
   [161, 168, 'amb_fire', 0.03], [172, 186, 'amb_wind', 0.04], [203, 207, 'amb_wind', 0.04], [212, 213, 'amb_fire', 0.03], [269, 269, 'amb_wind', 0.05], [274, 277, 'amb_wind', 0.045],
 ];
-const fr = (k: number, frac = 0) => Math.round((PAD + S[k].start + frac * (S[k].end - S[k].start)) * FPS);
-
-export const SfxTrack: React.FC<{shots?: ShotDef[]; total?: number}> = ({shots = [], total = 0}) => {
-  // встряски камеры → «бум» (кроме тех, что уже озвучены вручную рядом)
-  const manual = EV.map(([k, f]) => fr(k, f));
-  const hits: number[] = [];
-  for (const {sh, from} of layout(shots, S, total)) for (const h of sh.cam?.hits ?? []) {
-    const g = from + Math.round(h);
-    if (!manual.some((m) => Math.abs(m - g) < 8) && !hits.some((x) => Math.abs(x - g) < 5)) hits.push(g);
-  }
-  return (
-    <>
-      {EV.map(([k, f, snd], i) => (
-        <Sequence key={`e${i}`} from={fr(k, f)} durationInFrames={60} name={`sfx ${snd} s${k}`}>
-          <Audio src={staticFile(`sfx/${snd}.wav`)} volume={VOL[snd]} />
-        </Sequence>
-      ))}
-      {hits.map((g, i) => (
-        <Sequence key={`h${i}`} from={g} durationInFrames={20} name="sfx hit"><Audio src={staticFile('sfx/slap.wav')} volume={0.07} /></Sequence>
-      ))}
-      {AMB.map(([a, b, snd, v], i) => {
-        const from = fr(a) - 6, to = b + 1 < S.length ? fr(b + 1) : Math.round((PAD + AUDIO_DURATION) * FPS);
-        const d = Math.max(30, to - from);
-        return (
-          <Sequence key={`a${i}`} from={from} durationInFrames={d} name={`amb ${snd}`}>
-            <Audio loop src={staticFile(`sfx/${snd}.wav`)} volume={(f) => v * Math.max(0, Math.min(1, f / 15, (d - f) / 15))} />
-          </Sequence>
-        );
-      })}
-    </>
-  );
-};
+export const SfxTrack: React.FC<{shots?: ShotDef[]; total?: number}> = ({shots = [], total = 0}) => (
+  <SfxGeneric S={S} ev={EV} amb={AMB} shots={shots} total={total} audioDur={AUDIO_DURATION} />
+);

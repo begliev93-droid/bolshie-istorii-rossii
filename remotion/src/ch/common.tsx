@@ -115,10 +115,10 @@ export const Censor: React.FC<{x: number; y: number; w?: number; h?: number; at?
   </g>;
 };
 /** отрывной календарь */
-export const Calendar: React.FC<{x: number; y: number; label: string; flip?: boolean}> = ({x, y, label, flip = true}) => {
+export const Calendar: React.FC<{x: number; y: number; label: string; flip?: boolean; day?: number | string}> = ({x, y, label, flip = true, day: fixed}) => {
   const f = useCurrentFrame();
   const tr = useTr();
-  const day = flip ? 1 + (Math.floor(f / 3) % 31) : 1;
+  const day = fixed ?? (flip ? 1 + (Math.floor(f / 3) % 31) : 1);
   return <g transform={`translate(${x} ${y})`}>
     <rect x={-170} y={-200} width={340} height={400} rx={20} fill="#FFF" stroke={C.ink} strokeWidth={8} />
     <rect x={-170} y={-200} width={340} height={100} rx={20} fill={C.red} stroke={C.ink} strokeWidth={8} />

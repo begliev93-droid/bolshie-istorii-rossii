@@ -42,3 +42,13 @@ export const SCIENTIST: Look = {h: 1.05, skin: '#F6D2B8', shirt: '#FFFFFF', robe
 export const WIFE: Look = {h: 0.95, wide: 0.85, skin: '#F6D2B8', shirt: '#2E6A8A', dress: true, hair: '#3A2418', hairStyle: 'curly'};
 export const EMPRESS: Look = {h: 1.05, wide: 1.1, skin: '#F6D2B8', shirt: '#E8E2F2', dress: true, hat: 'crown', hatColor: C.gold, hair: '#E8E2D2', hairStyle: 'curly'};
 export const SWEATER: Look = {h: 1.0, skin: '#F6D2B8', shirt: '#4A7A9A', pants: '#3A3A44', hair: '#5A3A22', hairStyle: 'short'};
+// ——— 02 Оймякон ———
+export const KUZMICH_COAT: Look = {...KUZMICH, wide: 1.8, shirt: '#8A5A3A', hat: 'ushanka', hatColor: '#6A4A2A', collar: '#D8C8A8', belt: C.ochre};
+export const ENGLISH_COAT: Look = {...ENGLISH, shirt: '#C8B08A', robe: false, hat: 'bowler'};
+export const ENGLISH_FUR: Look = {...ENGLISH, shirt: '#7A5A3A', wide: 1.4, hat: 'ushanka', hatColor: '#5A3A22', collar: '#E8DCC0'};
+export const YAKUT: Look = {h: 1.0, wide: 1.35, skin: '#E8B98A', shirt: '#7A5A3A', pants: '#4A3A2A', shoes: '#D8C8A8', hair: '#1A1410', hairStyle: 'short', hat: 'ushanka', hatColor: '#5A3A22', collar: '#E8DCC0', belt: C.red};
+export const YAKUT_W: Look = {h: 0.95, wide: 1.3, skin: '#E8B98A', shirt: '#2E6A8A', dress: true, hair: '#1A1410', hairStyle: 'braid', hat: 'ushanka', hatColor: '#D8C8A8', collar: '#E8DCC0'};
+export const KID_FUR: Look = {kid: true, h: 0.6, head: 1.5, wide: 1.2, skin: '#E8B98A', shirt: C.red, pants: '#3A3A44', shoes: '#D8C8A8', hair: '#1A1410', hairStyle: 'short', hat: 'ushanka', hatColor: '#5A3A22', collar: '#E8DCC0'};
+export const GEOLOGIST: Look = {h: 1.05, wide: 1.2, skin: '#F2C29B', shirt: '#5A6A4A', pants: '#3A3A2A', hair: '#3A2A1A', hairStyle: 'short', beard: 'short', beardColor: '#3A2A1A', hat: 'ushanka', hatColor: '#4A3A2A', belt: C.ink};
+export const PILOT: Look = {h: 1.05, wide: 1.25, skin: '#F2C29B', shirt: '#5A4A3A', pants: '#3A3A2A', hat: 'helmet', hatColor: '#6A4A2A', hairStyle: 'none', collar: '#E8DCC0'};
+export const RUNNER: Look = {h: 1.0, wide: 1.0, skin: '#F2C29B', shirt: C.blue, pants: '#2A2A2A', hair: '#3A2A1A', hairStyle: 'short', hat: 'cap', hatColor: C.red};

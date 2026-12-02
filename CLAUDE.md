@@ -19,4 +19,4 @@
 ## Видео 02 — Оймякон
 - [x] Шаг 3 сценарий: videos/02-oymyakon (script.md, voice.txt; факты — Википедия ru/en, 02.12)
 - [x] Шаг 4 озвучка: audio/voice_raw.mp3 (9:38, −14,8 LUFS), sentences.ts (216 предл.). ⚠ последнее слово «Оймяконские» обрезано — ждём перегенерацию концовки (213–215)
-- [ ] Шаг 5 анимация
+- [x] Шаг 5 анимация: remotion/src/ch02 (o1, o2, sfx02, index), композиция Oymyakon02. Новое в библиотеке: lib/animals.tsx (Beast: лошадь/корова/бык), lib/yakut.tsx (сцены Якутии), Puppet.frost, lib/sfxlib.tsx (общий SFX)

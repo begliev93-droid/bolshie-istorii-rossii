@@ -20,7 +20,7 @@ export type PuppetProps = {
   name: string; look: Look; x?: number; y?: number; s?: number; flip?: boolean;
   pose?: Pose; mood?: Mood; talk?: boolean; walk?: number; prop?: PropKind; red?: number;
   lean?: number; look2?: number; /** взгляд -1..1 */ armT?: number; /** 0..1 фаза для whip/pour */
-  shiver?: number; opacity?: number;
+  shiver?: number; opacity?: number; /** иней 0..1 */ frost?: number;
 };
 
 const D2R = Math.PI / 180;
@@ -174,6 +174,12 @@ export const Puppet: React.FC<PuppetProps> = (p) => {
         <g transform={`rotate(${tilt} 0 ${neckY})`}>
           <Two draw={headDraw} />
           {face}
+          {(p.frost ?? 0) > 0 && <g opacity={p.frost}>
+            {[-1, 1].map((sd) => <path key={sd} d={`M ${sd * R * 0.2} ${hy - R * 0.32} Q ${sd * R * 0.36} ${hy - R * 0.46} ${sd * R * 0.56} ${hy - R * 0.32}`} fill="none" stroke="#FFF" strokeWidth={9} strokeLinecap="round" />)}
+            {[-1, 1].map((sd) => <path key={'l' + sd} d={`M ${sd * R * 0.22} ${hy - R * 0.06} L ${sd * R * 0.52} ${hy - R * 0.06}`} stroke="#E8F4FF" strokeWidth={5} strokeLinecap="round" />)}
+            <path d={`M ${-R * 0.5} ${hy + R * 0.46} Q 0 ${hy + R * 0.62} ${R * 0.5} ${hy + R * 0.46}`} fill="none" stroke="#FFF" strokeWidth={8} strokeLinecap="round" strokeDasharray="6 10" />
+            {[0, 1, 2, 3, 4, 5].map((i) => <circle key={i} cx={Math.cos(i * 1.05 + 3.6) * R * 0.95} cy={hy + Math.sin(i * 1.05 + 3.6) * R * 0.95} r={5} fill="#FFF" />)}
+          </g>}
         </g>
         <Two draw={(m) => armDraw(AR, m)} />
         {p.prop && p.prop !== 'none' && (
